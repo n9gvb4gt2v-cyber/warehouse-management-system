@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Login</title>
+<link rel="stylesheet" href="style.css">
+
+<script>
+function validateLogin(){
+    var u = document.getElementById("username").value;
+    var p = document.getElementById("password").value;
+
+    if(u=="" || p==""){
+        alert("All fields required");
+        return false;
+    }
+    return true;
+}
+</script>
+<meta charset="UTF-8">
+</head>
+<body>
+
+<h2>🔐 Warehouse Login</h2>
+
+<form action="login.php" method="POST" onsubmit="return validateLogin()">
+
+<!-- IMAGE -->
+<img src="https://cdn-icons-png.flaticon.com/512/891/891462.png" 
+     alt="login" 
+     style="display:block; margin:auto; width:80px;">
+
+<br>
+
+<input type="text" name="username" id="username" placeholder="Username">
+<input type="password" name="password" id="password" placeholder="Password">
+
+<input type="submit" value="Login">
+
+</form>
+
+<a href="index.html">⬅ Back</a>
+
+</body>
+</html>
